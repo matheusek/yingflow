@@ -7,7 +7,7 @@ import os
 from dataclasses import dataclass
 from typing import Callable, Iterable, List, Optional
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 
 @dataclass(frozen=True)

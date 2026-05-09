@@ -17,6 +17,7 @@ Scripts operacionais do laboratório.
 
 - `scripts/collect/bybit_collect_orderflow.py`
 - `scripts/download/bybit_download_kline.py`
+- `scripts/download/download_research_klines.py`
 - `scripts/build/build_sol_ai_dataset.py`
 - `scripts/report/orderflow_report.py`
 - `scripts/study/study_sol_conditional_strategy.py`
@@ -27,3 +28,9 @@ Scripts operacionais do laboratório.
 ## Regra
 
 Se um script deixar de ser específico e virar componente reutilizável, ele deve migrar para `src/yingflow/`.
+
+## Download em lote
+
+Para baixar `SOLUSDT` e `BTCUSDT` em `1m`, `5m` e `15m`:
+
+`python3 scripts/download/download_research_klines.py --days 30`

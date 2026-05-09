@@ -8,7 +8,7 @@ import sys
 from datetime import datetime
 
 # Allow running without installing the package.
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from yingflow.system.config import MVPConfig  # noqa: E402

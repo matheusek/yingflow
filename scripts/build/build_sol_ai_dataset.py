@@ -6,7 +6,7 @@ import os
 import sys
 
 # Allow running without installing the package.
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from yingflow.ai import build_research_dataset, write_feature_rows_csv  # noqa: E402

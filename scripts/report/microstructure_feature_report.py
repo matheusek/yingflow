@@ -7,7 +7,7 @@ import os
 import sys
 from statistics import mean
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from yingflow.microstructure import aggression_features, tape_speed_features  # noqa: E402

@@ -7,7 +7,7 @@ import os
 import sys
 from typing import Dict, List
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from yingflow.ai.dataset import FeatureRow, build_feature_rows, load_kline_csv  # noqa: E402

@@ -8,7 +8,7 @@ import sys
 from typing import List
 
 # Allow running without installing the package.
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from yingflow.ai import evaluate_walk_forward_baseline, generate_walk_forward_splits  # noqa: E402

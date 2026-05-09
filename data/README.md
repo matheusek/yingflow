@@ -10,6 +10,15 @@ Se precisarmos versionar algo, colocamos uma amostra pequena (ex: `data/sample/`
 - `data/processed/`: saídas limpas ou alinhadas para pesquisa
 - artefatos pequenos e já vinculados a um estudo podem ficar em `studies/.../artifacts/`
 
+## Estrutura sugerida para mercado
+
+- `data/raw/bybit/klines/<SYMBOL>/<INTERVAL>/`
+
+Exemplo:
+
+- `data/raw/bybit/klines/SOLUSDT/1m/bybit_kline_SOLUSDT_1m_30d.csv`
+- `data/raw/bybit/klines/BTCUSDT/15m/bybit_kline_BTCUSDT_15m_30d.csv`
+
 ## Regra
 
 Nunca tratar `data/raw/` como lugar de relatório.
