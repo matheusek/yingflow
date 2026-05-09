@@ -13,11 +13,15 @@ Se precisarmos versionar algo, colocamos uma amostra pequena (ex: `data/sample/`
 ## Estrutura sugerida para mercado
 
 - `data/raw/bybit/klines/<SYMBOL>/<INTERVAL>/`
+- `data/raw/bybit/funding/<SYMBOL>/`
+- `data/raw/bybit/open_interest/<SYMBOL>/<INTERVAL>/`
 
 Exemplo:
 
 - `data/raw/bybit/klines/SOLUSDT/1m/bybit_kline_SOLUSDT_1m_30d.csv`
 - `data/raw/bybit/klines/BTCUSDT/15m/bybit_kline_BTCUSDT_15m_30d.csv`
+- `data/raw/bybit/funding/ETHUSDT/bybit_funding_ETHUSDT_60d.csv`
+- `data/raw/bybit/open_interest/AVAXUSDT/5min/bybit_open_interest_AVAXUSDT_5min_30d.csv`
 
 ## Regra
 

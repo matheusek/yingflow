@@ -19,7 +19,11 @@ def main() -> int:
     p = argparse.ArgumentParser(
         description="Download Bybit research klines for many symbols and intervals."
     )
-    p.add_argument("--symbols", nargs="+", default=["SOLUSDT", "BTCUSDT"])
+    p.add_argument(
+        "--symbols",
+        nargs="+",
+        default=["SOLUSDT", "BTCUSDT", "ETHUSDT", "XRPUSDT", "AVAXUSDT"],
+    )
     p.add_argument("--intervals", nargs="+", default=["1", "5", "15"])
     p.add_argument("--days", type=int, default=30)
     p.add_argument("--category", default="linear", choices=["linear", "spot", "inverse"])
