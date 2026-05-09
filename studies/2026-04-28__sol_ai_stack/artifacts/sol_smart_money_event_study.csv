@@ -1,0 +1,17 @@
+type,name,count_or_trades,long_avg_net_bps,short_avg_net_bps,best_side_or_win_rate,best_avg_or_total
+event,sweep_plus_choch_up,0,0.00000000,0.00000000,long,0.00000000
+event,sweep_plus_choch_down,0,0.00000000,0.00000000,long,0.00000000
+event,disp_plus_bos_up,140,-2.83985054,-21.50014946,long,-2.83985054
+event,disp_plus_bos_down,167,-19.46697376,-4.87302624,short,-4.87302624
+event,choch_up,144,-8.36076022,-15.97923978,long,-8.36076022
+event,displacement_up,387,-15.39818567,-8.94181433,short,-8.94181433
+event,bullish_sweep,377,-15.17292972,-9.16707028,short,-9.16707028
+event,bullish_fvg,847,-15.14342755,-9.19657245,short,-9.19657245
+event,choch_down,143,-13.97836368,-10.36163632,short,-10.36163632
+event,bearish_fvg,833,-10.36730245,-13.97269755,long,-10.36730245
+event,displacement_down,424,-10.50851034,-13.83148966,long,-10.50851034
+event,bearish_sweep,349,-11.39659184,-12.94340816,long,-11.39659184
+strategy,reversal_sweeps,0,0.00000000,,0.00000000,0.00000000
+strategy,continuation_displacement,307,-3.94584514,,0.42671010,-1211.37445721
+strategy,choch_with_fvg,83,-16.93318626,,0.32530120,-1405.45445976
+strategy,sweeps_with_btc_alignment,80,-17.78725517,,0.43750000,-1422.98041365
