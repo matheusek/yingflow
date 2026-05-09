@@ -9,6 +9,25 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def _interval_label(interval: str) -> str:
+    mapping = {
+        "1": "1m",
+        "3": "3m",
+        "5": "5m",
+        "15": "15m",
+        "30": "30m",
+        "60": "1h",
+        "120": "2h",
+        "240": "4h",
+        "360": "6h",
+        "720": "12h",
+        "D": "1d",
+        "W": "1w",
+        "M": "1mo",
+    }
+    return mapping.get(interval, interval)
+
+
 def _run(cmd: list[str]) -> None:
     proc = subprocess.run(cmd, cwd=str(ROOT))
     if proc.returncode != 0:
@@ -30,7 +49,7 @@ def main() -> int:
     p.add_argument(
         "--out-root",
         default=str(ROOT / "data" / "raw" / "bybit" / "klines"),
-        help="Root output directory; files are stored as <out-root>/<symbol>/<interval>m/<file>.csv",
+        help="Root output directory; files are stored as <out-root>/<symbol>/<interval-label>/<file>.csv",
     )
     p.add_argument("--base-url", default="https://api.bybit.com")
     p.add_argument("--insecure", action="store_true", help="Disable TLS certificate verification.")
@@ -41,9 +60,10 @@ def main() -> int:
 
     for symbol in args.symbols:
         for interval in args.intervals:
-            interval_dir = Path(args.out_root) / symbol / f"{interval}m"
+            label = _interval_label(interval)
+            interval_dir = Path(args.out_root) / symbol / label
             interval_dir.mkdir(parents=True, exist_ok=True)
-            out = interval_dir / f"bybit_kline_{symbol}_{interval}m_{args.days}d.csv"
+            out = interval_dir / f"bybit_kline_{symbol}_{label}_{args.days}d.csv"
             _run(
                 [
                     sys.executable,

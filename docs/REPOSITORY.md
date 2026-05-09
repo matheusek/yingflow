@@ -19,6 +19,10 @@
   - código reutilizável por domínio
 - `scripts/`
   - entrada operacional para coleta, montagem de dataset e execução de estudos
+- `docs/CURRENT_STATE.md`
+  - estado operacional para retomada de sessão
+- `docs/RESEARCH_LOG.md`
+  - memória cumulativa de decisões e aprendizados
 
 ## Taxonomia sugerida
 

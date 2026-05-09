@@ -1,6 +1,9 @@
 # Docs Index
 
 - `REPOSITORY.md`: mapa do repositório e taxonomia de pastas
+- `SOL_RESEARCH_ROADMAP.md`: ordem recomendada de estudos estatísticos para `SOLUSDT`
+- `CURRENT_STATE.md`: estado atual para retomada rápida do trabalho
+- `RESEARCH_LOG.md`: memória cumulativa das decisões de pesquisa
 - `PROCESS.md`: como propor/validar uma hipótese e transformar em estratégia
 - `METRICS.md`: métricas padrão (R, drawdown, PF, expectancy, custos, slippage)
 - `COSTS.md`: fee/funding/slippage (modelo de custo)
